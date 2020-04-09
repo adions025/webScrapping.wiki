@@ -1,7 +1,7 @@
 # Estudio de mareas a lo largo de una vía fluvial
 ## Autores
-Adonis Rafael González Godoy
-Eduardo Tremps Pallarés
+* Adonis Rafael González Godoy
+* Eduardo Tremps Pallarés
 
 ## Descripción
 Los barcos cuando navegan por cualquier zona, deben asegurarse de que hay una profundidad suficiente para no varar. Por eso, es absolutamente necesario saber cuando se llega a un lugar qué profundidades tenemos para garantizar que podemos navegar con seguridad. 
