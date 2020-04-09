@@ -1,4 +1,4 @@
-# Estudio de mareas a lo largo de la vida fluvial
+# Estudio de mareas a lo largo de una vía fluvial
 ## Autores
 Adonis Rafael González Godoy
 Eduardo Tremps Pallarés
@@ -17,5 +17,6 @@ Como puede verse, comprobar el nivel de profundidad es necesario y muchas veces 
 El sitio web utilizado es el del [Servicio de Hidrografía Naval](http://www.hidro.gob.ar/oceanografia/Tmareas/Form_Tmareas.asp), que proporciona datos públicos de diferentes variables en el ámbito naval y es comúnmente utilizado en Argentina. Al tener datos de diferentes boyas de medición con alturas de nivel de agua cada cierto tiempo, es una fuente perfecta para este cometido.
 Por eso, es de agradecer al servicio de Hidrografía Naval Argentino su labor y el proporcionar estos datos. Nos han dado permiso para mostrar estos datos ya que son totalmente públicos y abierto, siendo común que sean empleados por todo tipo de empresas y comunidades educativas.
 
-##
+##Utilidad
+Como se ha visto en apartados precedentes la utilidad es muy clara, con estos datos del conjunto de boyas que se quiera, se puede saber la profundidad mínima que encontraremos durante nuestra navegación, y podemos planear a qué horas es más seguro pasar por un determinado lugar.
 
