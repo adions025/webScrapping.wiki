@@ -19,7 +19,7 @@ Por eso, es de agradecer al servicio de Hidrografía Naval Argentino su labor y 
 
 ## Dataset
 En el csv donde se encuentran los datos extraídos, pueden verse una serie de valores, en primer lugar estos van agrupados por **meses**, **días** y **horas**. Esto es importante, ya que estos datos sin un contexto temporal no servirían de nada. Dentro de su contexto temporal podemos encontrar:
-* **Altura de agua** en función de la hora, esta marca a un tiempo concreto (mes, día y hora) qué altura había en ese momento en ese lugar donde está situada la boya. 
+* **Altura de agua** este campo marca a un tiempo concreto (mes, día y hora) qué nivel de agua en metros había en ese momento en ese lugar donde está situada la boya. 
 Así como una tabla superior que comenta los niveles más altos y más bajos de marea así como el nivel medio del agua.
 
 ## Utilidad
