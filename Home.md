@@ -18,7 +18,17 @@ El sitio web utilizado es el del [Servicio de Hidrografía Naval](http://www.hid
 Por eso, es de agradecer al servicio de Hidrografía Naval Argentino su labor y el proporcionar estos datos. Nos han dado permiso para mostrar estos datos ya que son totalmente públicos y abierto, siendo común que sean empleados por todo tipo de empresas y comunidades educativas.
 
 ## Dataset
-En el csv donde se encuentran los datos extraídos, pueden verse una serie de valores, en primer lugar estos van agrupados por **meses**, **días **y **horas**. Esto es importante, ya que estos datos sin un contexto temporal noi servirían de nada. Dentro de su contexto temporal podemos encontrar la **altura de agua** en función de la hora. Así como una tablita superior que comenta los niveles más altos y más bajos de marea así como el nivel medio del agua.
+En el csv donde se encuentran los datos extraídos, pueden verse una serie de valores, en primer lugar estos van agrupados por **meses**, **días** y **horas**. Esto es importante, ya que estos datos sin un contexto temporal no servirían de nada. Dentro de su contexto temporal podemos encontrar:
+* **Altura de agua** en función de la hora, esta marca a un tiempo concreto (mes, día y hora) qué altura había en ese momento en ese lugar donde está situada la boya. 
+Así como una tabla superior que comenta los niveles más altos y más bajos de marea así como el nivel medio del agua.
 
 ## Utilidad
 Como se ha visto en apartados precedentes la utilidad es muy clara, con estos datos del conjunto de boyas que se quiera, se puede saber la profundidad mínima que encontraremos durante nuestra navegación, y podemos planear a qué horas es más seguro pasar por un determinado lugar. También es necesario comparar entre los meses para ver los periodos en los que las mareas se repiten, de forma que se puede predecir de forma aproximada con qué podemos encontrarnos un determinado día a una determinada hora.
+
+##Licencia
+Se ha decidido escoger una licencia del tipo _CC BY-SA 4.0 License_ los motivos de esto son:
+* Se da total libertad para el uso de estos datos ya sea con fines educativos o comerciales así como el de transformarlos a tal uso
+* Se ha de de mencionar convenientemente la autoría de estos datos así como las modificaciones que se hayan efectuadoen caso de haberlos hecho.
+
+##Código del Dataset
+Puede accederse al código fuente a través del siguiente clicando aquí
