@@ -33,7 +33,9 @@ Se ha decidido escoger una licencia del tipo _CC BY-SA 4.0 License_ los motivos 
 ## Código del Dataset
 Puede accederse al código fuente a través del siguiente pinchando [aquí](https://github.com/adions025/webScrapping)
 
-##Recursos
+## Recursos
 Subirats, L., Calvo, M. (2019). Web Scraping. Editorial UOC.
+
 Masip, D. (2010). El lenguaje Python. Editorial UOC.
+
 Lawson, R. (2015). Web Scraping with Python. Packt Publishing Ltd. Chapter 2. Scraping the Data.
