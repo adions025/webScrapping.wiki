@@ -22,13 +22,13 @@ En el csv donde se encuentran los datos extraídos, pueden verse una serie de va
 * **Mes:**
 * **Día:**
 * **Hora:Minuto:**
-* **Altura:** de agua este campo marca a un tiempo concreto (mes, día y hora) qué nivel de agua en metros había en ese momento en ese lugar donde está situada la boya. 
+* **Altura de agua:** este campo marca a un tiempo concreto (mes, día y hora) qué nivel de agua en metros había en ese momento en ese lugar donde está situada la boya. 
 Así como una tabla superior que comenta los niveles más altos y más bajos de marea así como el nivel medio del agua.
 
 ## Utilidad
 Como se ha visto en apartados precedentes la utilidad es muy clara, con estos datos del conjunto de boyas que se quiera, se puede saber la profundidad mínima que encontraremos durante nuestra navegación, y podemos planear a qué horas es más seguro pasar por un determinado lugar. También es necesario comparar entre los meses para ver los periodos en los que las mareas se repiten, de forma que se puede predecir de forma aproximada con qué podemos encontrarnos un determinado día a una determinada hora.
 
-##Licencia
+## Licencia
 Se ha decidido escoger una licencia del tipo _CC BY-SA 4.0 License_ los motivos de esto son:
 * Se da total libertad para el uso de estos datos ya sea con fines educativos o comerciales así como el de transformarlos a tal uso
 * Se ha de de mencionar convenientemente la autoría de estos datos así como las modificaciones que se hayan efectuadoen caso de haberlos hecho.
@@ -38,5 +38,5 @@ Puede accederse al código fuente a través del siguiente pinchando [aquí](http
 
 ## Recursos
 * Subirats, L., Calvo, M. (2019). Web Scraping. Editorial UOC.
-* Masip, D. (2010). El lenguaje Python. Editorial UOC.
+* Masip, D. (2010). El Lenguaje Python. Editorial UOC.
 * Lawson, R. (2015). Web Scraping with Python. Packt Publishing Ltd. Chapter 2. Scraping the Data.
