@@ -29,7 +29,7 @@ Se describe con más detalles los diferentes campos/atributos que conforman el d
 * **Mes:** Este campo hace referencia al mes que se obteniene los datos.
 * **Día:** Respresenta el día en el que se han recogido los datos.
 * **hh:mm:** Hace referencia al tiempo exacto en horas y minutos que se han recogido los datos.
-* **Altura de agua:** Este campo marca el nivel de agua en metros había en ese instante de tiempo y en ese lugar donde está situada la boya. 
+* **Altura de agua:** Este campo marca el nivel de agua en metros.
 
 También en el dataset se incluye una tabla que contiene las estadísticas de los niveles más altos, más bajos y medios.
 ### Licencia
