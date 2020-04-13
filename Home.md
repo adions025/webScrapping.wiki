@@ -13,7 +13,8 @@ Para zonas de navegación muy extensas (horas de navegación), como en las vías
 Para clarificar el contenido se muestra la siguiente imagen:
 
 ![Altura de marea en función de la hora en Houston (Texas). Fuente: https://www.almanac.com/astronomy/tides/TX/Pasadena/2019-12-31](https://www.almanac.com/sites/default/modules/tides/graph/9913/2019/12/31)
-Altura de marea en función de la hora en Houston (Texas). Fuente: https://www.almanac.com/astronomy/tides/TX/Pasadena/2019-12-31
+Figura 1: Altura de marea en función de la hora en Houston (Texas). 
++ Fuente: https://www.almanac.com/astronomy/tides/TX/Pasadena/2019-12-31
 
 Como puede verse, comprobar el nivel de profundidad es necesario y muchas veces no es fácil cuando hay grandes mareas, porque estos pueden cambiar mucho.
 
