@@ -37,11 +37,11 @@ La licencia para este conjuntos de datos es **_CC BY-SA 4.0 License_**, los moti
 * Se da total libertad para el uso de estos datos ya sea con fines educativos o comerciales así como el de transformarlos a tal uso.
 * Se ha de de mencionar convenientemente la autoría de estos datos así como las modificaciones que se hayan efectuadoen caso de haberlos hecho.
 
-## Fuentes
+## Resultados
 ### Código fuente del programa
-Puede accederse al código fuente a través del siguiente enlace [Github](https://github.com/adions025/webScrapping)
+Puede accederse al código fuente a través del siguiente enlace: Github](https://github.com/adions025/webScrapping)
 ### Acceso al dataset
-Puede accederse al dataset fuente a través del siguiente pinchando [Zenodo](https://zenodo.org/)
+Puede accederse al dataset fuente a través del siguiente enlace: [Zenodo](https://zenodo.org/)
 
 ## Recursos
 * Subirats, L., Calvo, M. (2019). Web Scraping. Editorial UOC.
