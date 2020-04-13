@@ -20,7 +20,7 @@ Es necesario comprobar el nivel de profundidad y no es una tarea fácil cuando h
 ## Información y sitio web
 El sitio web utilizado es del [Servicio de Hidrografía Naval](http://www.hidro.gob.ar/oceanografia/Tmareas/Form_Tmareas.asp) de la República Argentina, que proporciona datos públicos de diferentes variables en el ámbito naval y es comúnmente utilizado en Argentina. El tener datos de diferentes boyas de medición con alturas de nivel de agua cada cierto tiempo, es una fuente perfecta para este cometido.
 ### Agradecimiento
-Se agradece al servicio de Hidrografía Naval Argentino por su labor y por proporcionar estos datos. Nos han dado permiso para mostrar estos datos ya que son totalmente públicos y abiertos, siendo común que sean empleados por todo tipo de empresas y comunidades educativas.
+Se agradece al servicio de Hidrografía Naval Argentino por su labor y por proporcionar estos datos, ya que son totalmente públicos y abiertos, siendo común que sean empleados por todo tipo de empresas y comunidades educativas.
 
 ## Dataset
 En el csv donde se encuentran los datos extraídos, pueden verse una serie de valores, en primer lugar estos van agrupados por **meses**, **días** y **horas**. Esto es importante, ya que estos datos sin un contexto temporal no servirían de nada. Dentro de su contexto temporal podemos encontrar:
