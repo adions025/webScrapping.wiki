@@ -19,6 +19,8 @@ Es necesario comprobar el nivel de profundidad y no es una tarea fácil cuando h
 
 ## Información y sitio web
 El sitio web utilizado es del [Servicio de Hidrografía Naval](http://www.hidro.gob.ar/oceanografia/Tmareas/Form_Tmareas.asp) de la República Argentina, que proporciona datos públicos de diferentes variables en el ámbito naval y es comúnmente utilizado en Argentina. El tener datos de diferentes boyas de medición con alturas de nivel de agua cada cierto tiempo, es una fuente perfecta para este cometido.
+### Utilidad
+Como se ha visto en apartados precedentes la utilidad es muy clara, con estos datos del conjunto de boyas que se quiera, se puede saber la profundidad mínima que encontraremos durante nuestra navegación, y podemos planear a qué horas es más seguro pasar por un determinado lugar. También es necesario comparar entre los meses para ver los periodos en los que las mareas se repiten, de forma que se puede predecir de forma aproximada con qué podemos encontrarnos un determinado día a una determinada hora.
 ### Agradecimiento
 Se agradece al servicio de Hidrografía Naval Argentino por su labor y por proporcionar estos datos, ya que son totalmente públicos y abiertos, siendo común que sean empleados por todo tipo de empresas y comunidades educativas.
 
@@ -29,9 +31,6 @@ En el csv donde se encuentran los datos extraídos, pueden verse una serie de va
 * **Hora:Minuto:**
 * **Altura de agua:** este campo marca a un tiempo concreto (mes, día y hora) qué nivel de agua en metros había en ese momento en ese lugar donde está situada la boya. 
 Así como una tabla superior que comenta los niveles más altos y más bajos de marea así como el nivel medio del agua.
-
-## Utilidad
-Como se ha visto en apartados precedentes la utilidad es muy clara, con estos datos del conjunto de boyas que se quiera, se puede saber la profundidad mínima que encontraremos durante nuestra navegación, y podemos planear a qué horas es más seguro pasar por un determinado lugar. También es necesario comparar entre los meses para ver los periodos en los que las mareas se repiten, de forma que se puede predecir de forma aproximada con qué podemos encontrarnos un determinado día a una determinada hora.
 
 ## Licencia
 Se ha decidido escoger una licencia del tipo _CC BY-SA 4.0 License_ los motivos de esto son:
