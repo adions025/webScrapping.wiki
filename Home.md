@@ -30,15 +30,17 @@ Se describe con más detalles los diferentes campos/atributos que conforman el d
 * **Día:** Respresenta el día en el que se han recogido los datos.
 * **hh:mm:** Hace referencia al tiempo exacto en horas y minutos que se han recogido los datos.
 * **Altura de agua:** Este campo marca el nivel de agua en metros había en ese instante de tiempo y en ese lugar donde está situada la boya. 
+
 También en el dataset se incluye una tabla que contiene las estadísticas de los niveles más altos, más bajos y medios.
 ### Licencia
 La licencia para este conjuntos de datos es **_CC BY-SA 4.0 License_**, los motivos se citan a continuación:
 * Se da total libertad para el uso de estos datos ya sea con fines educativos o comerciales así como el de transformarlos a tal uso.
 * Se ha de de mencionar convenientemente la autoría de estos datos así como las modificaciones que se hayan efectuadoen caso de haberlos hecho.
 
-## Código fuente del programa
+## Fuentes
+### Código fuente del programa
 Puede accederse al código fuente a través del siguiente enlace [Github](https://github.com/adions025/webScrapping)
-## Acceso al dataset
+### Acceso al dataset
 Puede accederse al dataset fuente a través del siguiente pinchando [Zenodo](https://zenodo.org/)
 
 ## Recursos
