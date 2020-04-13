@@ -25,22 +25,21 @@ Como se ha visto en apartados precedentes la utilidad es muy clara, con estos da
 Se agradece al servicio de Hidrografía Naval Argentino por su labor y por proporcionar estos datos, ya que son totalmente públicos y abiertos, siendo común que sean empleados por todo tipo de empresas y comunidades educativas.
 
 ## Dataset
-En el csv donde se encuentran los datos extraídos, se puede observar una serie de valores, en primer lugar estos van agrupados por **meses**, **días** y **horas**. Esto es importante, ya que estos datos sin un contexto temporal no servirían de nada. Dentro de su contexto temporal podemos encontrar:
-* **Mes:** Este campo hace referencia al mes del cual se obteniene los datos.
+Se describe con más detalles los diferentes campos/atributos que conforman el dataset. Estos campos van agrupados por **meses**, **días** y **horas**. Esto es importante, ya que estos datos sin un contexto temporal no servirían de nada.
+* **Mes:** Este campo hace referencia al mes que se obteniene los datos.
 * **Día:** Respresenta el día en el que se han recogido los datos.
 * **Hora:Minuto:** Hace referencia al tiempo exacto en horas y minutos que se han recogido los datos.
 * **Altura de agua:** Este campo marca el nivel de agua en metros había en ese instante de tiempo y en ese lugar donde está situada la boya. 
-Así como una tabla superior que comenta los niveles más altos y más bajos de marea así como el nivel medio del agua.
-
+También en el dataset se incluye una tabla que contiene las estadísticas de los niveles más altos, más bajos y medios.
 ## Licencia
 La licencia para este conjuntos de datos es **_CC BY-SA 4.0 License_**, los motivos se citan a continuación:
 * Se da total libertad para el uso de estos datos ya sea con fines educativos o comerciales así como el de transformarlos a tal uso.
 * Se ha de de mencionar convenientemente la autoría de estos datos así como las modificaciones que se hayan efectuadoen caso de haberlos hecho.
 
 ## Código fuente del programa
-Puede accederse al código fuente a través del siguiente pinchando [aquí](https://github.com/adions025/webScrapping)
-## Acceso al dataset (Zenodo)
-Puede accederse al código fuente a través del siguiente pinchando [aquí](https://github.com/adions025/webScrapping)
+Puede accederse al código fuente a través del siguiente enlace [Github](https://github.com/adions025/webScrapping)
+## Acceso al dataset
+Puede accederse al dataset fuente a través del siguiente pinchando [Zenodo](https://zenodo.org/)
 
 ## Recursos
 * Subirats, L., Calvo, M. (2019). Web Scraping. Editorial UOC.
