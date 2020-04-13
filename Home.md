@@ -5,10 +5,13 @@
 
 ## Descripción
 Los barcos cuando navegan por cualquier zona, deben asegurarse de que hay una profundidad suficiente para no varar. Por eso, es absolutamente necesario conocer las profundidades para navegar con seguridad.
+
 En algunas zonas de Argentina, se da el caso de que existen mareas altas, que hacen variar  mucho la profundidad, pudiéndose dar la situación de que cuando estamos en pleamar (marea más alta, mayor nivel de agua) tenemos profundidad de sobra pero cuando estamos en bajamar (menos marea, menor nivel de agua) podríamos tener accidentes y varar.
+
 Para zonas de navegación muy extensas (horas de navegación), como en las vías fluviales, es interesante saber cómo va a ser la marea a lo largo del tránsito. 
 ## Representación gráfica
 Para clarificar el contenido se muestra la siguiente imagen:
+
 ![Altura de marea en función de la hora en Houston (Texas). Fuente: https://www.almanac.com/astronomy/tides/TX/Pasadena/2019-12-31](https://www.almanac.com/sites/default/modules/tides/graph/9913/2019/12/31)
 Altura de marea en función de la hora en Houston (Texas). Fuente: https://www.almanac.com/astronomy/tides/TX/Pasadena/2019-12-31
 
