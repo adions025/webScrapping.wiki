@@ -35,7 +35,7 @@ También en el dataset se incluye una tabla que contiene las estadísticas de lo
 ### Licencia
 La licencia para este conjuntos de datos es **_CC BY-SA 4.0 License_**, los motivos se citan a continuación:
 * Se da total libertad para el uso de estos datos ya sea con fines educativos o comerciales así como el de transformarlos a tal uso.
-* Se ha de de mencionar convenientemente la autoría de estos datos así como las modificaciones que se hayan efectuadoen caso de haberlos hecho.
+* Se ha de mencionar convenientemente la autoría de estos datos así como las modificaciones que se hayan efectuado en caso de haberlos hecho.
 
 ## Resultados
 ### Código fuente del programa
