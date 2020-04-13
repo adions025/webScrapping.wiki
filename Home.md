@@ -39,7 +39,7 @@ La licencia para este conjuntos de datos es **_CC BY-SA 4.0 License_**, los moti
 
 ## Resultados
 ### Código fuente del programa
-Puede accederse al código fuente a través del siguiente enlace: Github](https://github.com/adions025/webScrapping)
+Puede accederse al código fuente a través del siguiente enlace: [Github](https://github.com/adions025/webScrapping)
 ### Acceso al dataset
 Puede accederse al dataset fuente a través del siguiente enlace: [Zenodo](https://zenodo.org/)
 
