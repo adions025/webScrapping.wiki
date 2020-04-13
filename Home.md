@@ -33,8 +33,8 @@ En el csv donde se encuentran los datos extraídos, pueden verse una serie de va
 Así como una tabla superior que comenta los niveles más altos y más bajos de marea así como el nivel medio del agua.
 
 ## Licencia
-Se ha decidido escoger una licencia del tipo _CC BY-SA 4.0 License_ los motivos de esto son:
-* Se da total libertad para el uso de estos datos ya sea con fines educativos o comerciales así como el de transformarlos a tal uso
+Se licencia para este conjuntos de datos es:  CC BY-SA 4.0 License_ los motivos son:
+* Se da total libertad para el uso de estos datos ya sea con fines educativos o comerciales así como el de transformarlos a tal uso.
 * Se ha de de mencionar convenientemente la autoría de estos datos así como las modificaciones que se hayan efectuadoen caso de haberlos hecho.
 
 ## Código del Dataset
