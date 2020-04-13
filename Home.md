@@ -19,7 +19,10 @@ Por eso, es de agradecer al servicio de Hidrografía Naval Argentino su labor y 
 
 ## Dataset
 En el csv donde se encuentran los datos extraídos, pueden verse una serie de valores, en primer lugar estos van agrupados por **meses**, **días** y **horas**. Esto es importante, ya que estos datos sin un contexto temporal no servirían de nada. Dentro de su contexto temporal podemos encontrar:
-* **Altura de agua** este campo marca a un tiempo concreto (mes, día y hora) qué nivel de agua en metros había en ese momento en ese lugar donde está situada la boya. 
+* **Mes:**
+* **Día:**
+* **Hora:Minuto:**
+* **Altura:** de agua este campo marca a un tiempo concreto (mes, día y hora) qué nivel de agua en metros había en ese momento en ese lugar donde está situada la boya. 
 Así como una tabla superior que comenta los niveles más altos y más bajos de marea así como el nivel medio del agua.
 
 ## Utilidad
@@ -34,8 +37,6 @@ Se ha decidido escoger una licencia del tipo _CC BY-SA 4.0 License_ los motivos 
 Puede accederse al código fuente a través del siguiente pinchando [aquí](https://github.com/adions025/webScrapping)
 
 ## Recursos
-Subirats, L., Calvo, M. (2019). Web Scraping. Editorial UOC.
-
-Masip, D. (2010). El lenguaje Python. Editorial UOC.
-
-Lawson, R. (2015). Web Scraping with Python. Packt Publishing Ltd. Chapter 2. Scraping the Data.
+* Subirats, L., Calvo, M. (2019). Web Scraping. Editorial UOC.
+* Masip, D. (2010). El lenguaje Python. Editorial UOC.
+* Lawson, R. (2015). Web Scraping with Python. Packt Publishing Ltd. Chapter 2. Scraping the Data.
